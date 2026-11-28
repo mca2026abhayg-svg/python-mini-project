@@ -20,10 +20,14 @@ case-study-05/
 ├── main.py
 ├── data/library.json
 ├── tests/test_application.py
+├── screenshots/
+│   └── README.md
 ├── CLASS_DIAGRAM.md
 ├── AI_VERIFICATION_LOG.md
 └── RECONCILIATION_REPORT.md
 ```
+
+Screenshots of the main workflows are in [`screenshots/`](screenshots/).
 
 ## Run
 From this directory:

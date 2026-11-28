@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+<title id="title">Case Study 05 - Add a book</title>
+<desc id="desc">Terminal capture of the library management CLI demonstrating add a book.</desc>
+<style>
+  .terminal { font: 18px Menlo, Monaco, Consolas, monospace; fill: #e6edf3; }
+  .heading { font: 600 18px -apple-system, BlinkMacSystemFont, sans-serif; fill: #e6edf3; }
+  .caption { font: 13px -apple-system, BlinkMacSystemFont, sans-serif; fill: #8b949e; }
+</style>
+<rect width="1440" height="540" rx="14" fill="#0d1117"/>
+<path d="M14 0h1412a14 14 0 0 1 14 14v56H0V14A14 14 0 0 1 14 0Z" fill="#161b22"/>
+<circle cx="28" cy="28" r="7" fill="#ff5f57"/><circle cx="52" cy="28" r="7" fill="#febc2e"/><circle cx="76" cy="28" r="7" fill="#28c840"/>
+<text x="720" y="33" text-anchor="middle" class="heading">Case Study 05 - Add a book</text>
+<text x="52" y="102" class="caption">~/case-study-05  $  python3 main.py</text>
+<line x1="40" y1="122" x2="1400" y2="122" stroke="#30363d"/>
+<text x="52" y="158" class="terminal">Library Management</text>
+<text x="52" y="183" class="terminal">1. Add member</text>
+<text x="52" y="208" class="terminal">2. Add resource</text>
+<text x="52" y="233" class="terminal">3. Search members</text>
+<text x="52" y="258" class="terminal">4. Search resources</text>
+<text x="52" y="283" class="terminal">5. Issue resource</text>
+<text x="52" y="308" class="terminal">6. Return resource</text>
+<text x="52" y="333" class="terminal">7. List active loans</text>
+<text x="52" y="358" class="terminal">8. Reconciliation report</text>
+<text x="52" y="383" class="terminal">9. Exit</text>
+<text x="52" y="408" class="terminal">Choose: Resource ID: Title: Kind (book/digital): B005: Python Demonstration Book (available)</text>
+<text x="52" y="516" class="caption">Captured from an isolated CLI run; demo records were not written to project data.</text>
+</svg>
