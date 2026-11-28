@@ -1,0 +1,71 @@
+{
+  "members": [
+    {
+      "member_id": "M001",
+      "name": "Asha Rao",
+      "email": "asha@example.edu",
+      "active": true
+    },
+    {
+      "member_id": "M002",
+      "name": "Vikram Singh",
+      "email": "vikram@example.edu",
+      "active": true
+    },
+    {
+      "member_id": "1",
+      "name": "abhay",
+      "email": "abhay@gmail.com",
+      "active": true
+    },
+    {
+      "member_id": "2",
+      "name": "rajat",
+      "email": "rajat@123",
+      "active": true
+    },
+    {
+      "member_id": "3",
+      "name": "anirudh",
+      "email": "anirudh@gmail.com",
+      "active": true
+    }
+  ],
+  "resources": [
+    {
+      "kind": "book",
+      "resource_id": "B001",
+      "title": "Python for MCA",
+      "status": "available"
+    },
+    {
+      "kind": "digital",
+      "resource_id": "D001",
+      "title": "Data Structures Notes",
+      "status": "available"
+    },
+    {
+      "kind": "book",
+      "resource_id": "102",
+      "title": "rich dad poor dad",
+      "status": "available"
+    },
+    {
+      "kind": "book",
+      "resource_id": "103",
+      "title": "doomsday",
+      "status": "available"
+    }
+  ],
+  "loans": [
+    {
+      "loan_id": "L-2288261F",
+      "member_id": "2",
+      "resource_id": "102",
+      "issue_date": "2025-11-09",
+      "due_date": "2025-11-23",
+      "return_date": "2027-11-09",
+      "fine": 3545.0
+    }
+  ]
+}
